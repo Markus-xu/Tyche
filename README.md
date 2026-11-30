@@ -28,9 +28,7 @@
 
 This repository contains single-step MeanFlow pretraining and multi-step curriculum fine-tuning on 6-hourly weather fields.
 
-## Results
-
-### Figure · Seven-day forecasts
+## Results · Seven-day forecasts
 
 <p align="center">
   <a href="docs/figures/seven-day-forecasts.png">
