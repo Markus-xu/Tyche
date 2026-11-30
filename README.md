@@ -114,3 +114,23 @@ Each stage saves the weights with the lowest validation CRPS as `*_stage<N>_h<H>
 | `dataloader_api/dataloader.py` | HDF5 dataset, sampling, and normalization |
 | `generating/loss.py` | MeanFlow training objective |
 | `generating/precond.py` | MeanFlow model wrapper |
+
+
+---
+
+## Citation
+
+If you use Tyche in your research, please cite the paper.
+
+```bibtex
+@misc{xu2026tyche,
+  title         = {{Tyche: One Step Flow for Efficient Probabilistic Weather Forecasting}},
+  author        = {Xu, Fan and Gao, Yuan and Wang, Kun and Su, Rui and Ling, Fenghua and Wu, Hao and Ouyang, Wanli},
+  year          = {2026},
+  eprint        = {2605.06916},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2605.06916},
+  url           = {https://arxiv.org/abs/2605.06916}
+}
+```
