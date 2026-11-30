@@ -134,3 +134,9 @@ If you use Tyche in your research, please cite the paper.
   url           = {https://arxiv.org/abs/2605.06916}
 }
 ```
+
+---
+
+## License
+
+The Tyche source code is released under the [MIT License](LICENSE).
